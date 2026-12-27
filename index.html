@@ -13,7 +13,6 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="وِردُك">
-
 <link rel="canonical" href="https://wirduk.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wirduk">
@@ -30,13 +29,13 @@
 <main id="app"></main>
 <nav id="tabs" hidden>
 <button data-act="tab" data-arg="today"><svg viewBox="0 0 24 24"><path d="M12 6.5C9.8 5 7 4.5 4 4.8v13c3-.3 5.8.2 8 1.7 2.2-1.5 5-2 8-1.7v-13c-3-.3-5.8.2-8 1.7z"/><path d="M12 6.5v13"/></svg><span></span></button>
+<button data-act="tab" data-arg="week"><svg viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M4 10h16M8.5 3.5v4M15.500 3.5v4"/></svg><span></span></button>
 <button data-act="tab" data-arg="hifz"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg><span></span></button>
-<button data-act="tab" data-arg="settings"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14"/><circle cx="9" cy="7" r="2" class="fill"/><circle cx="15" cy="12" r="2" class="fill"/><circle cx="8" cy="17" r="2" class="fill"/></svg><span></span></button>
+<button data-act="tab" data-arg="progress"><svg viewBox="0 0 24 24"><path d="M4 4v16h16"/><path d="M7.5 15l4-4.500 3 2.500 5-6.500"/></svg><span></span></button>
 </nav>
 <div id="sheet" hidden><div class="backdrop" data-act="close"></div><div class="panel" role="dialog" aria-modal="true"><div class="grip"></div><div id="sheet-body"></div></div></div>
 <div id="toast" role="status" aria-live="polite"></div>
 <noscript><p style="padding:24px;text-align:center">يحتاج وِردُك إلى تفعيل JavaScript. Wirduk needs JavaScript.</p></noscript>
-
 <div id="cannot-start" hidden style="position:fixed;top:0;right:0;bottom:0;left:0;z-index:999;overflow:auto;background:#f5f3ec;color:#17261d;padding:72px 24px 40px;text-align:center;font-family:system-ui,sans-serif;line-height:1.7">
 <img src="icons/icon-192.png" alt="" width="72" height="72" style="width:72px;height:72px;border-radius:18px">
 <div id="cs-old" hidden>
@@ -67,6 +66,6 @@
 </p>
 </div>
 </div>
-<script>(function(){var r=91,d=/Chrome\/(\d+)/.exec(navigator.userAgent),a=!!d&&Number(d[1])<r,o=!1;function t(i){if(!window.wirdukStarted){document.getElementById("cs-old").hidden=i!=="old",document.getElementById("cs-fail").hidden=i==="old",document.getElementById("cannot-start").hidden=!1;var e=window.Capacitor;!o&&e&&e.addListener&&e.nativePromise&&(o=!0,e.addListener("App","backButton",function(){window.wirdukStarted||e.nativePromise("App","exitApp",{})}))}}if(a){t("old");return}window.addEventListener("error",function(){t("fail")}),setTimeout(function(){t("fail")},15e3);var n=document.createElement("script");n.type="module",n.src="js/app.js",document.body.appendChild(n)})();</script>
+<script>(function(){var r=91,d=/Chrome\/(\d+)/.exec(navigator.userAgent),a=!!d&&Number(d[1])<r,o=!1;function t(i){if(!window.wirdukStarted){document.getElementById("cs-old").hidden=i!=="old",document.getElementById("cs-fail").hidden=i==="old",document.getElementById("cannot-start").hidden=!1;var e=window.Capacitor;!o&&e&&e.addListener&&e.nativePromise&&(o=!0,e.addListener("App","backButton",function(){window.wirdukStarted||e.nativePromise("App","exitApp",{})}))}}if(a){t("old");return}window.addEventListener("error",function(){t("fail")}),setTimeout(function(){t("fail")},15e3);var n=document.createElement("script");n.type="module",n.src="js/app.js",n.onerror=function(){t("fail")},document.body.appendChild(n)})();</script>
 </body>
 </html>
