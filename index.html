@@ -14,6 +14,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="وِردُك">
+
 <link rel="canonical" href="https://wirduk.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wirduk">
@@ -27,6 +28,7 @@
 <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
+<div id="toast" role="status" aria-live="polite"></div>
 <main id="app"></main>
 <nav id="tabs" hidden>
 <button data-act="tab" data-arg="today"><svg viewBox="0 0 24 24"><path class="solid" d="M12 6.5C9.8 5 7 4.5 4 4.8v13c3-.3 5.8.2 8 1.7 2.2-1.5 5-2 8-1.7v-13c-3-.3-5.8.2-8 1.7z"/><path class="cut" d="M12 7v12"/></svg><span></span></button>
@@ -35,8 +37,8 @@
 <button data-act="tab" data-arg="progress"><svg viewBox="0 0 24 24" ><path d="M4 4v16h16"/><path class="thick" d="M7.5 15l4-4.500 3 2.500 5-6.500"/></svg><span></span></button>
 </nav>
 <div id="sheet" hidden><div class="backdrop" data-act="close"></div><div class="panel" role="dialog" aria-modal="true"><div id="sheet-body"></div></div></div>
-<div id="toast" role="status" aria-live="polite"></div>
 <noscript><p style="padding:24px;text-align:center">يحتاج وِردُك إلى تفعيل JavaScript. Wirduk needs JavaScript.</p></noscript>
+
 <div id="cannot-start" hidden style="position:fixed;top:0;right:0;bottom:0;left:0;z-index:999;overflow:auto;background:#f2f1ec;color:#17261d;padding:72px 24px 40px;text-align:center;font-family:system-ui,sans-serif;line-height:1.7">
 <img src="icons/icon-192.png" alt="" width="72" height="72" style="width:72px;height:72px;border-radius:18px">
 <div id="cs-old" hidden>
